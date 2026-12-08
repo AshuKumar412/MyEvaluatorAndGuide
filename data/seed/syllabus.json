@@ -1,0 +1,209 @@
+[
+  {
+    "subject": "DSA",
+    "topic": "Arrays & Two Pointers",
+    "subtopic": "Sliding Window, Kadane, Prefix Sums",
+    "day_no": 1,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Strings",
+    "subtopic": "Anagrams, Palindromes, KMP & Rolling Hash",
+    "day_no": 4,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Recursion & Backtracking",
+    "subtopic": "Subsets, Permutations, N-Queens",
+    "day_no": 7,
+    "est_minutes": 75,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Linked List",
+    "subtopic": "Reversal, Cycle Detection, Merge Lists",
+    "day_no": 10,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Stack & Queue",
+    "subtopic": "Monotonic Stack, Deque, LRU Cache",
+    "day_no": 13,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Sorting & Searching",
+    "subtopic": "Binary Search on Answer, Merge/Quick Sort",
+    "day_no": 16,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Trees & BST",
+    "subtopic": "Traversals, LCA, Diameter, BST Ops",
+    "day_no": 20,
+    "est_minutes": 75,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Heaps & Priority Queue",
+    "subtopic": "Top-K, Median Stream, Merge K Lists",
+    "day_no": 25,
+    "est_minutes": 60,
+    "priority": "Medium",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Graphs",
+    "subtopic": "BFS/DFS, Topological Sort, Dijkstra, DSU",
+    "day_no": 29,
+    "est_minutes": 90,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Dynamic Programming",
+    "subtopic": "1D/2D DP, Knapsack, LCS, LIS",
+    "day_no": 35,
+    "est_minutes": 90,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "DSA",
+    "topic": "Greedy & Bit Manipulation",
+    "subtopic": "Intervals, Huffman, XOR Tricks",
+    "day_no": 42,
+    "est_minutes": 60,
+    "priority": "Medium",
+    "resources_url": ""
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "subtopic": "Joins, Group By, Having, Window Functions",
+    "day_no": 46,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OOP",
+    "subtopic": "SOLID, Polymorphism, Encapsulation, Design Patterns",
+    "day_no": 50,
+    "est_minutes": 45,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Core CS",
+    "topic": "DBMS",
+    "subtopic": "Normalization, ACID, Indexing (B+ Tree), Locks",
+    "day_no": 53,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OS",
+    "subtopic": "Processes/Threads, Deadlocks, Virtual Memory, Scheduling",
+    "day_no": 57,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Core CS",
+    "topic": "CN",
+    "subtopic": "OSI/TCP-IP, HTTP/HTTPS, DNS, Subnetting",
+    "day_no": 61,
+    "est_minutes": 45,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Core CS",
+    "topic": "System Design",
+    "subtopic": "Caching, Load Balancing, CAP, Sharding",
+    "day_no": 65,
+    "est_minutes": 60,
+    "priority": "Medium",
+    "resources_url": ""
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages & Profit/Loss",
+    "subtopic": "Successive %, Markup/Discount",
+    "day_no": 68,
+    "est_minutes": 45,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Work & Speed Distance",
+    "subtopic": "Pipes, Trains, Boats, Relative Speed",
+    "day_no": 71,
+    "est_minutes": 45,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Quant",
+    "topic": "P&C, Probability & SI/CI",
+    "subtopic": "Counting, Conditional Prob, Compounding",
+    "day_no": 74,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  },
+  {
+    "subject": "Reasoning",
+    "topic": "Puzzles, Series & Syllogisms",
+    "subtopic": "Blood Relations, Clocks, Data Sufficiency",
+    "day_no": 78,
+    "est_minutes": 45,
+    "priority": "Medium",
+    "resources_url": ""
+  },
+  {
+    "subject": "Verbal",
+    "topic": "Grammar, Vocab & RC",
+    "subtopic": "Error Spotting, Para-jumbles, Passages",
+    "day_no": 82,
+    "est_minutes": 45,
+    "priority": "Medium",
+    "resources_url": ""
+  },
+  {
+    "subject": "Interview Prep",
+    "topic": "HR, Resume & Company Mocks",
+    "subtopic": "STAR Method, TCS/Infosys/Product OA Prep",
+    "day_no": 86,
+    "est_minutes": 60,
+    "priority": "High",
+    "resources_url": ""
+  }
+]

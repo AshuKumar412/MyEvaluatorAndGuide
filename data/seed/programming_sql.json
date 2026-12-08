@@ -1,0 +1,470 @@
+[
+  {
+    "subject": "Python",
+    "topic": "Python",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the output of: print(type([]) is list, type(()) is tuple)?",
+    "options": [
+      "True True",
+      "True False",
+      "False True",
+      "SyntaxError"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "[] is a list and () is a tuple.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "python",
+      "python"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Python",
+    "topic": "Python",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the output of: a = [1, 2, 3]; b = a; b.append(4); print(a)?",
+    "options": [
+      "[1, 2, 3, 4]",
+      "[1, 2, 3]",
+      "Error",
+      "[4]"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "b = a copies the reference, so mutating b mutates the same list.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "python",
+      "python"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Python",
+    "topic": "Python",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In Python, which of the following is immutable?",
+    "options": [
+      "tuple",
+      "list",
+      "dict",
+      "set"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Tuples are immutable; lists, dicts, and sets are mutable.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "python",
+      "python"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Python",
+    "topic": "Python",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the time complexity of average-case lookup `key in dict` in Python?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Python dicts are hash tables with O(1) average lookup.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "python",
+      "python"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Python",
+    "topic": "Python",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What does `list( zip([1,2], [3,4,5]) )` return?",
+    "options": [
+      "[(1, 3), (2, 4)]",
+      "[(1, 3), (2, 4), (None, 5)]",
+      "ValueError",
+      "[(1, 2), (3, 4)]"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "zip() stops at the shortest iterable.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "python",
+      "python"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "C/C++",
+    "topic": "C/C++",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In C++, what is the size of `int` typically on a 64-bit system (LP64/LLP64)?",
+    "options": [
+      "4 bytes",
+      "2 bytes",
+      "1 byte",
+      "16 bytes"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Standard 64-bit compilers use 4 bytes (32 bits) for int.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "c/c++",
+      "c/c++"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "C/C++",
+    "topic": "C/C++",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "What is a dangling pointer in C/C++?",
+    "options": [
+      "A pointer pointing to freed/deallocated memory",
+      "A NULL pointer",
+      "A void pointer",
+      "A pointer to a constant"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "After free/delete, the pointer still holds the old address.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "c/c++",
+      "c/c++"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "C/C++",
+    "topic": "C/C++",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which C++ STL container uses a Red-Black Tree internally?",
+    "options": [
+      "std::map",
+      "std::unordered_map",
+      "std::vector",
+      "std::deque"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "std::map and std::set are balanced BSTs (Red-Black Trees) with O(log n) ops.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "c/c++",
+      "c/c++"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "C/C++",
+    "topic": "C/C++",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "What is the purpose of `virtual` keyword on a base class destructor in C++?",
+    "options": [
+      "Ensures derived destructor is called when deleting via base pointer",
+      "Prevents inheritance",
+      "Makes destructor inline",
+      "Allocates on stack"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Without a virtual destructor, deleting a derived object via base pointer causes undefined behavior / memory leak.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "c/c++",
+      "c/c++"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Java",
+    "topic": "Java",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In Java, `String` is:",
+    "options": [
+      "Immutable",
+      "Mutable",
+      "A primitive type",
+      "Always stored off-heap"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Java String objects are immutable; use StringBuilder for mutable strings.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "java",
+      "java"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Java",
+    "topic": "Java",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which keyword prevents a Java class from being subclassed?",
+    "options": [
+      "final",
+      "static",
+      "abstract",
+      "private"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A final class cannot be extended.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "java",
+      "java"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Java",
+    "topic": "Java",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the difference between `==` and `.equals()` in Java for Objects?",
+    "options": [
+      "== compares references; .equals() compares content (when overridden)",
+      "Both compare content",
+      "Both compare references",
+      "== is only for Strings"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "== checks reference equality; .equals() checks logical equality.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "java",
+      "java"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Java",
+    "topic": "Java",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "In Java, `HashMap` allows:",
+    "options": [
+      "One null key and multiple null values",
+      "No null keys",
+      "Thread-safe concurrent writes without sync",
+      "Sorted key iteration"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HashMap permits one null key and any number of null values.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "java",
+      "java"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which SQL clause is used to filter groups created by GROUP BY?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "WHERE filters rows before grouping; HAVING filters groups after aggregation.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "sql",
+      "sql_queries"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which JOIN returns all rows from the left table and matching rows from the right table (NULL if no match)?",
+    "options": [
+      "LEFT JOIN",
+      "INNER JOIN",
+      "CROSS JOIN",
+      "NATURAL JOIN"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "LEFT OUTER JOIN preserves all left table rows.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "sql",
+      "sql_queries"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "To find the 2nd highest salary from an `Employees(salary)` table, which query is standard?",
+    "options": [
+      "SELECT MAX(salary) FROM Employees WHERE salary < (SELECT MAX(salary) FROM Employees)",
+      "SELECT salary FROM Employees LIMIT 2",
+      "SELECT MIN(salary) FROM Employees",
+      "SELECT AVG(salary) FROM Employees"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Subquery finds the max, outer query finds max strictly less than that.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "sql",
+      "sql_queries"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "What is the difference between DELETE and TRUNCATE in SQL?",
+    "options": [
+      "DELETE is DML (row-by-row, rollbackable); TRUNCATE is DDL (deallocates pages, faster)",
+      "TRUNCATE has a WHERE clause",
+      "DELETE cannot be rolled back",
+      "They are identical"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "DELETE logs individual row deletions and supports WHERE; TRUNCATE resets the table.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "sql",
+      "sql_queries"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "SQL",
+    "topic": "SQL Queries",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which window function assigns consecutive ranks without gaps even when there are ties?",
+    "options": [
+      "DENSE_RANK()",
+      "RANK()",
+      "ROW_NUMBER()",
+      "NTILE()"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "DENSE_RANK() produces 1, 1, 2 whereas RANK() produces 1, 1, 3.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "sql",
+      "sql_queries"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "subject": "Core CS",
+    "topic": "OOP",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which OOP principle allows a subclass to provide a specific implementation of a method already defined in its superclass?",
+    "options": [
+      "Polymorphism (Method Overriding)",
+      "Encapsulation",
+      "Abstraction",
+      "Composition"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Runtime polymorphism is achieved via method overriding.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "oop"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OOP",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Bundling data and methods that operate on that data within a single unit while restricting direct access is:",
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Overloading",
+      "Coupling"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Encapsulation hides internal state behind public interfaces.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "oop"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OOP",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Composition ('has-a') is often preferred over Inheritance ('is-a') because:",
+    "options": [
+      "It reduces tight coupling and allows runtime behavior changes",
+      "It uses less RAM always",
+      "Java does not support inheritance",
+      "It eliminates classes"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Composition avoids fragile base class problems.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "oop"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "DBMS",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which Normal Form eliminates partial functional dependencies on a composite primary key?",
+    "options": [
+      "2NF (Second Normal Form)",
+      "1NF",
+      "3NF",
+      "BCNF"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "2NF requires 1NF and no non-prime attribute partially dependent on a candidate key.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "dbms"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "DBMS",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In ACID properties, 'I' stands for:",
+    "options": [
+      "Isolation",
+      "Integrity",
+      "Indexing",
+      "Inheritance"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "ACID = Atomicity, Consistency, Isolation, Durability.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "dbms"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "DBMS",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which index structure is most commonly used by relational databases (MySQL/PostgreSQL) for range queries?",
+    "options": [
+      "B+ Tree",
+      "Hash Index",
+      "Bitmap Index",
+      "Linked List"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "B+ Trees store data pointers in leaf nodes linked sequentially for fast range scans.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "dbms"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "DBMS",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A deadlock in DBMS transactions can be detected using a:",
+    "options": [
+      "Wait-For Graph",
+      "B-Tree",
+      "Two-Phase Commit",
+      "Write-Ahead Log"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A cycle in the Wait-For Graph indicates a deadlock.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "dbms"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OS",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which four Coffman conditions must hold simultaneously for a deadlock to occur?",
+    "options": [
+      "Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait",
+      "Paging, Segmentation, Thrashing, Swapping",
+      "FCFS, SJF, RR, Priority",
+      "Read, Write, Execute, Append"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Breaking any one of the four Coffman conditions prevents deadlock.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "os"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OS",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "What is Thrashing in an Operating System?",
+    "options": [
+      "Excessive paging where the CPU spends more time swapping pages than executing",
+      "CPU overheating",
+      "Deadlock between two threads",
+      "Disk fragmentation"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Occurs when working set exceeds available physical frames.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "os"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OS",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which CPU scheduling algorithm can cause starvation for long processes?",
+    "options": [
+      "Shortest Job First (SJF)",
+      "Round Robin",
+      "FCFS",
+      "Multilevel Feedback Queue with aging"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Continuous arrival of short jobs starves long jobs unless aging is used.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "os"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "OS",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Virtual memory allows:",
+    "options": [
+      "Executing programs larger than physical RAM using disk swap",
+      "Faster L1 cache access",
+      "Eliminating the OS kernel",
+      "Running without a CPU"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Virtual memory maps virtual pages to physical frames or disk.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "os"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "CN",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which layer of the OSI model is responsible for routing packets across networks (IP)?",
+    "options": [
+      "Network Layer (Layer 3)",
+      "Transport Layer (Layer 4)",
+      "Data Link Layer (Layer 2)",
+      "Session Layer (Layer 5)"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Layer 3 (Network) handles logical addressing (IP) and routing.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "cn"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "CN",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "TCP differs from UDP in that TCP:",
+    "options": [
+      "Is connection-oriented, reliable, and ordered",
+      "Has lower header overhead",
+      "Does not use port numbers",
+      "Is used for DNS queries only"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "TCP uses 3-way handshake, ACKs, and flow/congestion control.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "cn"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "CN",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the default port for HTTPS?",
+    "options": [
+      "443",
+      "80",
+      "22",
+      "53"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HTTP is 80, HTTPS is 443, SSH is 22, DNS is 53.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "cn"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "CN",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "DNS primarily translates:",
+    "options": [
+      "Domain names to IP addresses",
+      "MAC addresses to IP addresses",
+      "Private IPs to Public IPs",
+      "HTTP to TCP"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "DNS resolves human-readable hostnames to IP addresses.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "cn"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "System Design",
+    "qtype": "mcq_single",
+    "difficulty": "Hard",
+    "question": "Consistent Hashing is used in distributed caches/databases primarily to:",
+    "options": [
+      "Minimize key remapping when nodes are added or removed",
+      "Encrypt passwords",
+      "Compress HTTP payloads",
+      "Replace SQL joins"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Only ~K/N keys move when a node joins or leaves the hash ring.",
+    "marks": 3.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "system_design"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "System Design",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "According to the CAP theorem, during a network partition (P), a distributed data store must choose between:",
+    "options": [
+      "Consistency (C) and Availability (A)",
+      "Latency and Throughput",
+      "SQL and NoSQL",
+      "Caching and Sharding"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CAP: Partition tolerance is mandatory in distributed systems, so choose CP or AP.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "system_design"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "System Design",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which caching strategy writes data to cache and database simultaneously?",
+    "options": [
+      "Write-Through",
+      "Write-Back",
+      "Cache-Aside",
+      "Read-Through"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Write-Through updates both cache and DB synchronously.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "system_design"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "Software Engineering",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In Agile Scrum, a time-boxed iteration (typically 1-4 weeks) is called a:",
+    "options": [
+      "Sprint",
+      "Waterfall",
+      "Epic",
+      "Release Train"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Scrum delivers increments in fixed-length Sprints.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "software_engineering"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "COA & Digital Logic",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which logic gate outputs 1 only when its two inputs are different?",
+    "options": [
+      "XOR",
+      "AND",
+      "OR",
+      "XNOR"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "XOR outputs 1 for (0,1) and (1,0).",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "coa_&_digital_logic"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "COA & Digital Logic",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Cache locality that accesses nearby memory addresses shortly after one address is called:",
+    "options": [
+      "Spatial Locality",
+      "Temporal Locality",
+      "Virtual Locality",
+      "Associative Locality"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Spatial locality refers to nearby addresses (e.g., array traversal).",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "coa_&_digital_logic"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "TOC",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which automaton recognizes Regular Languages?",
+    "options": [
+      "Finite Automaton (DFA/NFA)",
+      "Pushdown Automaton",
+      "Turing Machine",
+      "Linear Bounded Automaton"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Regular languages <-> DFA/NFA <-> Regular Expressions.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "toc"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "Cloud & Git",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which Git command combines commits from another branch onto the current branch with a linear history?",
+    "options": [
+      "git rebase",
+      "git status",
+      "git stash",
+      "git clone"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "git rebase replays commits on top of target branch.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "cloud_&_git"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "AI/ML Basics",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Overfitting in a Machine Learning model means:",
+    "options": [
+      "High accuracy on training data but poor generalization on test data",
+      "Poor accuracy on both train and test",
+      "Model has too few parameters",
+      "Dataset is too large"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Overfitting memorizes noise in training data.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "ai/ml_basics"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Core CS",
+    "topic": "AI/ML Basics",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Which metric is best for evaluating a binary classifier on a heavily imbalanced dataset?",
+    "options": [
+      "F1-Score / PR-AUC",
+      "Raw Accuracy",
+      "Mean Squared Error",
+      "R-Squared"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Accuracy can be misleadingly high on imbalanced classes; F1 balances precision & recall.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "core_cs",
+      "ai/ml_basics"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  }
+]

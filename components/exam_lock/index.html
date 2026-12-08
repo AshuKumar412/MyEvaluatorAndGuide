@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    body {
+      margin: 0;
+      padding: 10px 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
+      color: #f8fafc;
+      border: 1px solid rgba(124, 58, 237, 0.45);
+      border-radius: 12px;
+    }
+    .bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .pill-lock { background: rgba(124, 58, 237, 0.25); color: #c4b5fd; border: 1px solid #7c3aed; }
+    .pill-warn { background: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid #ef4444; }
+    .pill-timer { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid #10b981; font-variant-numeric: tabular-nums; }
+    button {
+      background: #7c3aed;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #6d28d9; }
+    .note { font-size: 11px; color: #94a3b8; margin-top: 6px; }
+    .banner {
+      display: none;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: rgba(239, 68, 68, 0.25);
+      border: 1px solid #ef4444;
+      color: #fecaca;
+      font-size: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+      <span class="pill pill-lock" id="lockLabel">🔒 Focus Lock</span>
+      <span class="pill pill-warn" id="violBadge">Violations: 0</span>
+      <span class="pill pill-timer" id="timerBadge">⏱ --:--</span>
+    </div>
+    <button id="fsBtn" type="button">⛶ Enter Fullscreen</button>
+  </div>
+  <div class="note">
+    Browser-based focus lock (not OS-level). Tab switches, window blur, fullscreen exit, right-click &amp; copy shortcuts are monitored.
+  </div>
+  <div class="banner" id="warnBanner"></div>
+
+  <script>
+    function sendMsg(type, data) {
+      window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data), "*");
+    }
+    function setComponentValue(val) {
+      sendMsg("streamlit:setComponentValue", { value: val });
+    }
+    function setFrameHeight(h) {
+      sendMsg("streamlit:setFrameHeight", { height: h });
+    }
+
+    let state = { lockLevel: "Focus", violations: 0, remaining: 0, initialized: false };
+    let timerInterval = null;
+    let lastEventTs = 0;
+
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+    }
+
+    function updateTimerUI() {
+      document.getElementById("timerBadge").textContent = "⏱ " + formatTime(state.remaining);
+    }
+
+    function reportViolation(vType, detail) {
+      if (state.lockLevel === "Practice") return;
+      const now = Date.now();
+      if (now - lastEventTs < 800) return;
+      lastEventTs = now;
+      state.violations += 1;
+      document.getElementById("violBadge").textContent = "Violations: " + state.violations;
+      const banner = document.getElementById("warnBanner");
+      banner.style.display = "block";
+      banner.textContent = "⚠️ Focus violation detected: " + vType + " (" + detail + ")";
+      setFrameHeight(125);
+      setComponentValue({
+        event_id: now + "_" + Math.random().toString(36).slice(2, 7),
+        type: vType,
+        detail: detail,
+        client_count: state.violations
+      });
+    }
+
+    document.getElementById("fsBtn").addEventListener("click", function () {
+      const target = window.parent.document ? window.parent.document.documentElement : document.documentElement;
+      if (target && target.requestFullscreen) {
+        target.requestFullscreen().catch(function () {
+          document.getElementById("warnBanner").style.display = "block";
+          document.getElementById("warnBanner").textContent = "ℹ️ Fullscreen blocked by browser/iframe; tab & blur monitoring remains active.";
+          setFrameHeight(120);
+        });
+      }
+    });
+
+    // Attach listeners to both iframe window and parent window (when same-origin)
+    function attachListeners(win, doc) {
+      try {
+        doc.addEventListener("visibilitychange", function () {
+          if (doc.hidden) reportViolation("tab_switch", "Page became hidden");
+        });
+        win.addEventListener("blur", function () {
+          reportViolation("window_blur", "Window lost focus");
+        });
+        doc.addEventListener("fullscreenchange", function () {
+          if (!doc.fullscreenElement && state.lockLevel !== "Practice") {
+            reportViolation("fullscreen_exit", "Exited fullscreen");
+          }
+        });
+        doc.addEventListener("contextmenu", function (e) { e.preventDefault(); });
+        doc.addEventListener("copy", function (e) { e.preventDefault(); reportViolation("copy_attempt", "Copy blocked"); });
+        doc.addEventListener("cut", function (e) { e.preventDefault(); });
+        doc.addEventListener("paste", function (e) { e.preventDefault(); });
+        doc.addEventListener("keydown", function (e) {
+          const k = (e.key || "").toLowerCase();
+          if (e.key === "F12" || ((e.ctrlKey || e.metaKey) && ["c", "v", "u", "p", "s"].includes(k))) {
+            e.preventDefault();
+            reportViolation("blocked_shortcut", "Shortcut " + e.key + " blocked");
+          }
+        });
+      } catch (err) {
+        // Cross-origin fallback handled gracefully
+      }
+    }
+
+    attachListeners(window, document);
+    if (window.parent && window.parent !== window) {
+      attachListeners(window.parent, window.parent.document);
+    }
+
+    window.addEventListener("message", function (event) {
+      if (event.data && event.data.type === "streamlit:render") {
+        const args = event.data.args || {};
+        state.lockLevel = args.lock_level || "Focus";
+        state.violations = args.violation_count || 0;
+        state.remaining = args.remaining_seconds || 0;
+        document.getElementById("lockLabel").textContent = "🔒 " + state.lockLevel + " Mode";
+        document.getElementById("violBadge").textContent = "Violations: " + state.violations;
+        updateTimerUI();
+        if (!timerInterval) {
+          timerInterval = setInterval(function () {
+            if (state.remaining > 0) {
+              state.remaining -= 1;
+              updateTimerUI();
+            }
+          }, 1000);
+        }
+        setFrameHeight(96);
+      }
+    });
+
+    sendMsg("streamlit:componentReady", { apiVersion: 1 });
+    setFrameHeight(96);
+  </script>
+</body>
+</html>

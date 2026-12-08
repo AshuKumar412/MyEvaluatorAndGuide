@@ -1,0 +1,4032 @@
+[
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 10% of 200?",
+    "options": [
+      "20",
+      "30",
+      "10",
+      "45"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "10/100 × 200 = 20.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 15% of 400?",
+    "options": [
+      "60",
+      "70",
+      "50",
+      "85"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "15/100 × 400 = 60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 20% of 350?",
+    "options": [
+      "70",
+      "80",
+      "60",
+      "95"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "20/100 × 350 = 70.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 25% of 480?",
+    "options": [
+      "120",
+      "130",
+      "110",
+      "145"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "25/100 × 480 = 120.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 12% of 500?",
+    "options": [
+      "60",
+      "70",
+      "50",
+      "85"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "12/100 × 500 = 60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 30% of 600?",
+    "options": [
+      "180",
+      "190",
+      "170",
+      "205"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "30/100 × 600 = 180.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 18% of 250?",
+    "options": [
+      "45",
+      "55",
+      "35",
+      "70"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "18/100 × 250 = 45.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 40% of 150?",
+    "options": [
+      "60",
+      "70",
+      "50",
+      "85"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "40/100 × 150 = 60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 5% of 800?",
+    "options": [
+      "40",
+      "50",
+      "30",
+      "65"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "5/100 × 800 = 40.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is 35% of 200?",
+    "options": [
+      "70",
+      "80",
+      "60",
+      "95"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "35/100 × 200 = 70.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 10% and then decreased by 10%. What is the net percentage change? (Case #11)",
+    "options": [
+      "1.0% decrease",
+      "1.0% increase",
+      "No change",
+      "10% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -10²/100 = -1.0%, i.e. 1.0% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 15% and then decreased by 15%. What is the net percentage change? (Case #12)",
+    "options": [
+      "2.25% decrease",
+      "2.25% increase",
+      "No change",
+      "15% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -15²/100 = -2.25%, i.e. 2.25% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 20% and then decreased by 20%. What is the net percentage change? (Case #13)",
+    "options": [
+      "4.0% decrease",
+      "4.0% increase",
+      "No change",
+      "20% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -20²/100 = -4.0%, i.e. 4.0% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 25% and then decreased by 25%. What is the net percentage change? (Case #14)",
+    "options": [
+      "6.25% decrease",
+      "6.25% increase",
+      "No change",
+      "25% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -25²/100 = -6.25%, i.e. 6.25% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 12% and then decreased by 12%. What is the net percentage change? (Case #15)",
+    "options": [
+      "1.44% decrease",
+      "1.44% increase",
+      "No change",
+      "12% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -12²/100 = -1.44%, i.e. 1.44% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 30% and then decreased by 30%. What is the net percentage change? (Case #16)",
+    "options": [
+      "9.0% decrease",
+      "9.0% increase",
+      "No change",
+      "30% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -30²/100 = -9.0%, i.e. 9.0% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 18% and then decreased by 18%. What is the net percentage change? (Case #17)",
+    "options": [
+      "3.24% decrease",
+      "3.24% increase",
+      "No change",
+      "18% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -18²/100 = -3.24%, i.e. 3.24% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 40% and then decreased by 40%. What is the net percentage change? (Case #18)",
+    "options": [
+      "16.0% decrease",
+      "16.0% increase",
+      "No change",
+      "40% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -40²/100 = -16.0%, i.e. 16.0% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 5% and then decreased by 5%. What is the net percentage change? (Case #19)",
+    "options": [
+      "0.25% decrease",
+      "0.25% increase",
+      "No change",
+      "5% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -5²/100 = -0.25%, i.e. 0.25% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Percentages",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "A number is first increased by 35% and then decreased by 35%. What is the net percentage change? (Case #20)",
+    "options": [
+      "12.25% decrease",
+      "12.25% increase",
+      "No change",
+      "35% decrease"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Net change = -35²/100 = -12.25%, i.e. 12.25% decrease.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "percentages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹200 and sold at a 10% profit. Find the selling price.",
+    "options": [
+      "220",
+      "240",
+      "205",
+      "210"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 10/100) = 200 × 1.1 = ₹220.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹400 and sold at a 25% profit. Find the selling price.",
+    "options": [
+      "500",
+      "520",
+      "485",
+      "425"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 25/100) = 400 × 1.25 = ₹500.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹500 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "600",
+      "620",
+      "585",
+      "520"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 500 × 1.2 = ₹600.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹800 and sold at a 15% profit. Find the selling price.",
+    "options": [
+      "920",
+      "940",
+      "905",
+      "815"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 15/100) = 800 × 1.15 = ₹920.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹1000 and sold at a 12% profit. Find the selling price.",
+    "options": [
+      "1120",
+      "1140",
+      "1105",
+      "1012"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 12/100) = 1000 × 1.12 = ₹1120.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹600 and sold at a 30% profit. Find the selling price.",
+    "options": [
+      "780",
+      "800",
+      "765",
+      "630"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 30/100) = 600 × 1.3 = ₹780.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹250 and sold at a 40% profit. Find the selling price.",
+    "options": [
+      "350",
+      "370",
+      "335",
+      "290"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 40/100) = 250 × 1.4 = ₹350.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹750 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "900",
+      "920",
+      "885",
+      "770"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 750 × 1.2 = ₹900.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹300 and sold at a 50% profit. Find the selling price.",
+    "options": [
+      "450",
+      "470",
+      "435",
+      "350"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 50/100) = 300 × 1.5 = ₹450.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹1200 and sold at a 25% profit. Find the selling price.",
+    "options": [
+      "1500",
+      "1520",
+      "1485",
+      "1225"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 25/100) = 1200 × 1.25 = ₹1500.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹450 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "540",
+      "560",
+      "525",
+      "470"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 450 × 1.2 = ₹540.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹900 and sold at a 10% profit. Find the selling price.",
+    "options": [
+      "990",
+      "1010",
+      "975",
+      "910"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 10/100) = 900 × 1.1 = ₹990.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹1500 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "1800",
+      "1820",
+      "1785",
+      "1520"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 1500 × 1.2 = ₹1800.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹350 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "420",
+      "440",
+      "405",
+      "370"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 350 × 1.2 = ₹420.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "An item is bought for ₹650 and sold at a 20% profit. Find the selling price.",
+    "options": [
+      "780",
+      "800",
+      "765",
+      "670"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SP = CP × (1 + 20/100) = 650 × 1.2 = ₹780.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 35,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹180 incurs a 10% loss. What is its cost price?",
+    "options": [
+      "200",
+      "225.00",
+      "180.00",
+      "190"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 10) = 180 × 100 / 90 = ₹200.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹300 incurs a 25% loss. What is its cost price?",
+    "options": [
+      "400",
+      "425.00",
+      "380.00",
+      "325"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 25) = 300 × 100 / 75 = ₹400.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹400 incurs a 20% loss. What is its cost price?",
+    "options": [
+      "500",
+      "525.00",
+      "480.00",
+      "420"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 20) = 400 × 100 / 80 = ₹500.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹680 incurs a 15% loss. What is its cost price?",
+    "options": [
+      "800",
+      "825.00",
+      "780.00",
+      "695"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 15) = 680 × 100 / 85 = ₹800.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹880 incurs a 12% loss. What is its cost price?",
+    "options": [
+      "1000",
+      "1025.00",
+      "980.00",
+      "892"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 12) = 880 × 100 / 88 = ₹1000.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹420 incurs a 30% loss. What is its cost price?",
+    "options": [
+      "600",
+      "625.00",
+      "580.00",
+      "450"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 30) = 420 × 100 / 70 = ₹600.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹150 incurs a 40% loss. What is its cost price?",
+    "options": [
+      "250",
+      "275.00",
+      "230.00",
+      "190"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 40) = 150 × 100 / 60 = ₹250.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹640 incurs a 20% loss. What is its cost price?",
+    "options": [
+      "800",
+      "825.00",
+      "780.00",
+      "660"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 20) = 640 × 100 / 80 = ₹800.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹250 incurs a 50% loss. What is its cost price?",
+    "options": [
+      "500",
+      "525.00",
+      "480.00",
+      "300"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 50) = 250 × 100 / 50 = ₹500.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Profit & Loss",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Selling an article for ₹900 incurs a 25% loss. What is its cost price?",
+    "options": [
+      "1200",
+      "1225.00",
+      "1180.00",
+      "925"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CP = SP × 100 / (100 - 25) = 900 × 100 / 75 = ₹1200.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "profit_&_loss"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 10 days and B can complete it in 15 days. Working together, in how many days will they finish it?",
+    "options": [
+      "6 days",
+      "25 days",
+      "7.5 days",
+      "9.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/10 + 1/15 = (10+15)/(150). Days = 150/25 = 6.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 12 days and B can complete it in 24 days. Working together, in how many days will they finish it?",
+    "options": [
+      "8 days",
+      "36 days",
+      "9.5 days",
+      "11.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/12 + 1/24 = (12+24)/(288). Days = 288/36 = 8.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 20 days and B can complete it in 30 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12 days",
+      "50 days",
+      "13.5 days",
+      "15.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/20 + 1/30 = (20+30)/(600). Days = 600/50 = 12.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 15 days and B can complete it in 30 days. Working together, in how many days will they finish it?",
+    "options": [
+      "10 days",
+      "45 days",
+      "11.5 days",
+      "13.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/15 + 1/30 = (15+30)/(450). Days = 450/45 = 10.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 6 days and B can complete it in 12 days. Working together, in how many days will they finish it?",
+    "options": [
+      "4 days",
+      "18 days",
+      "5.5 days",
+      "7.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/6 + 1/12 = (6+12)/(72). Days = 72/18 = 4.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 8 days and B can complete it in 24 days. Working together, in how many days will they finish it?",
+    "options": [
+      "6 days",
+      "32 days",
+      "7.5 days",
+      "9.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/8 + 1/24 = (8+24)/(192). Days = 192/32 = 6.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 12 days and B can complete it in 36 days. Working together, in how many days will they finish it?",
+    "options": [
+      "9 days",
+      "48 days",
+      "10.5 days",
+      "12.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/12 + 1/36 = (12+36)/(432). Days = 432/48 = 9.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 18 days and B can complete it in 36 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12 days",
+      "54 days",
+      "13.5 days",
+      "15.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/18 + 1/36 = (18+36)/(648). Days = 648/54 = 12.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 10 days and B can complete it in 40 days. Working together, in how many days will they finish it?",
+    "options": [
+      "8 days",
+      "50 days",
+      "9.5 days",
+      "11.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/10 + 1/40 = (10+40)/(400). Days = 400/50 = 8.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 14 days and B can complete it in 42 days. Working together, in how many days will they finish it?",
+    "options": [
+      "10.50 days",
+      "56 days",
+      "12.0 days",
+      "13.5 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/14 + 1/42 = (14+42)/(588). Days = 588/56 = 10.50.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 16 days and B can complete it in 48 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12 days",
+      "64 days",
+      "13.5 days",
+      "15.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/16 + 1/48 = (16+48)/(768). Days = 768/64 = 12.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 9 days and B can complete it in 18 days. Working together, in how many days will they finish it?",
+    "options": [
+      "6 days",
+      "27 days",
+      "7.5 days",
+      "9.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/9 + 1/18 = (9+18)/(162). Days = 162/27 = 6.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 20 days and B can complete it in 60 days. Working together, in how many days will they finish it?",
+    "options": [
+      "15 days",
+      "80 days",
+      "16.5 days",
+      "18.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/20 + 1/60 = (20+60)/(1200). Days = 1200/80 = 15.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 24 days and B can complete it in 48 days. Working together, in how many days will they finish it?",
+    "options": [
+      "16 days",
+      "72 days",
+      "17.5 days",
+      "19.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/24 + 1/48 = (24+48)/(1152). Days = 1152/72 = 16.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 30 days and B can complete it in 60 days. Working together, in how many days will they finish it?",
+    "options": [
+      "20 days",
+      "90 days",
+      "21.5 days",
+      "23.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/30 + 1/60 = (30+60)/(1800). Days = 1800/90 = 20.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 12 days and B can complete it in 12 days. Working together, in how many days will they finish it?",
+    "options": [
+      "6 days",
+      "24 days",
+      "7.5 days",
+      "9.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/12 + 1/12 = (12+12)/(144). Days = 144/24 = 6.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 18 days and B can complete it in 18 days. Working together, in how many days will they finish it?",
+    "options": [
+      "9 days",
+      "36 days",
+      "10.5 days",
+      "12.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/18 + 1/18 = (18+18)/(324). Days = 324/36 = 9.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 15 days and B can complete it in 60 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12 days",
+      "75 days",
+      "13.5 days",
+      "15.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/15 + 1/60 = (15+60)/(900). Days = 900/75 = 12.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 21 days and B can complete it in 42 days. Working together, in how many days will they finish it?",
+    "options": [
+      "14 days",
+      "63 days",
+      "15.5 days",
+      "17.0 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/21 + 1/42 = (21+42)/(882). Days = 882/63 = 14.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time & Work",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A can complete a job in 25 days and B can complete it in 50 days. Working together, in how many days will they finish it?",
+    "options": [
+      "16.67 days",
+      "75 days",
+      "18.17 days",
+      "19.67 days"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Combined rate = 1/25 + 1/50 = (25+50)/(1250). Days = 1250/75 = 16.67.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 45,
+    "tags": [
+      "quant",
+      "time_&_work"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 40 km/h for 3 hours. What distance does it cover?",
+    "options": [
+      "120 km",
+      "140 km",
+      "105 km",
+      "43 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 40 × 3 = 120 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 50 km/h for 4 hours. What distance does it cover?",
+    "options": [
+      "200 km",
+      "220 km",
+      "185 km",
+      "54 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 50 × 4 = 200 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 60 km/h for 5 hours. What distance does it cover?",
+    "options": [
+      "300 km",
+      "320 km",
+      "285 km",
+      "65 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 60 × 5 = 300 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 45 km/h for 2 hours. What distance does it cover?",
+    "options": [
+      "90 km",
+      "110 km",
+      "75 km",
+      "47 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 45 × 2 = 90 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 72 km/h for 3 hours. What distance does it cover?",
+    "options": [
+      "216 km",
+      "236 km",
+      "201 km",
+      "75 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 72 × 3 = 216 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 80 km/h for 2.5 hours. What distance does it cover?",
+    "options": [
+      "200 km",
+      "220 km",
+      "185 km",
+      "82.5 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 80 × 2.5 = 200 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 54 km/h for 4 hours. What distance does it cover?",
+    "options": [
+      "216 km",
+      "236 km",
+      "201 km",
+      "58 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 54 × 4 = 216 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 90 km/h for 3 hours. What distance does it cover?",
+    "options": [
+      "270 km",
+      "290 km",
+      "255 km",
+      "93 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 90 × 3 = 270 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 36 km/h for 5 hours. What distance does it cover?",
+    "options": [
+      "180 km",
+      "200 km",
+      "165 km",
+      "41 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 36 × 5 = 180 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "A train travels at 65 km/h for 2 hours. What distance does it cover?",
+    "options": [
+      "130 km",
+      "150 km",
+      "115 km",
+      "67 km"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Distance = Speed × Time = 65 × 2 = 130 km.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 18 km/h into m/s.",
+    "options": [
+      "5 m/s",
+      "50 m/s",
+      "18 m/s",
+      "64.8 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "18 × 5/18 = 5 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 36 km/h into m/s.",
+    "options": [
+      "10 m/s",
+      "100 m/s",
+      "36 m/s",
+      "129.6 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "36 × 5/18 = 10 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 54 km/h into m/s.",
+    "options": [
+      "15 m/s",
+      "150 m/s",
+      "54 m/s",
+      "194.4 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "54 × 5/18 = 15 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 72 km/h into m/s.",
+    "options": [
+      "20 m/s",
+      "200 m/s",
+      "72 m/s",
+      "259.2 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "72 × 5/18 = 20 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 90 km/h into m/s.",
+    "options": [
+      "25 m/s",
+      "250 m/s",
+      "90 m/s",
+      "324.0 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "90 × 5/18 = 25 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 108 km/h into m/s.",
+    "options": [
+      "30 m/s",
+      "300 m/s",
+      "108 m/s",
+      "388.8 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "108 × 5/18 = 30 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 126 km/h into m/s.",
+    "options": [
+      "35 m/s",
+      "350 m/s",
+      "126 m/s",
+      "453.6 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "126 × 5/18 = 35 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 144 km/h into m/s.",
+    "options": [
+      "40 m/s",
+      "400 m/s",
+      "144 m/s",
+      "518.4 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "144 × 5/18 = 40 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 27 km/h into m/s.",
+    "options": [
+      "7.50 m/s",
+      "12.5 m/s",
+      "27 m/s",
+      "97.2 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "27 × 5/18 = 7.50 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Time Speed Distance",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Convert 45 km/h into m/s.",
+    "options": [
+      "12.50 m/s",
+      "17.5 m/s",
+      "45 m/s",
+      "162.0 m/s"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "45 × 5/18 = 12.50 m/s.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 25,
+    "tags": [
+      "quant",
+      "time_speed_distance"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹1000 at 10% per annum for 2 years.",
+    "options": [
+      "₹200",
+      "₹300",
+      "₹150",
+      "₹1200"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (1000 × 10 × 2)/100 = ₹200.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹2000 at 5% per annum for 3 years.",
+    "options": [
+      "₹300",
+      "₹400",
+      "₹250",
+      "₹2300"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (2000 × 5 × 3)/100 = ₹300.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹5000 at 8% per annum for 2 years.",
+    "options": [
+      "₹800",
+      "₹900",
+      "₹750",
+      "₹5800"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (5000 × 8 × 2)/100 = ₹800.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹1500 at 10% per annum for 4 years.",
+    "options": [
+      "₹600",
+      "₹700",
+      "₹550",
+      "₹2100"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (1500 × 10 × 4)/100 = ₹600.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹3000 at 6% per annum for 3 years.",
+    "options": [
+      "₹540",
+      "₹640",
+      "₹490",
+      "₹3540"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (3000 × 6 × 3)/100 = ₹540.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹4000 at 5% per annum for 2 years.",
+    "options": [
+      "₹400",
+      "₹500",
+      "₹350",
+      "₹4400"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (4000 × 5 × 2)/100 = ₹400.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹2500 at 12% per annum for 2 years.",
+    "options": [
+      "₹600",
+      "₹700",
+      "₹550",
+      "₹3100"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (2500 × 12 × 2)/100 = ₹600.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹6000 at 5% per annum for 3 years.",
+    "options": [
+      "₹900",
+      "₹1000",
+      "₹850",
+      "₹6900"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (6000 × 5 × 3)/100 = ₹900.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹8000 at 10% per annum for 2 years.",
+    "options": [
+      "₹1600",
+      "₹1700",
+      "₹1550",
+      "₹9600"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (8000 × 10 × 2)/100 = ₹1600.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the Simple Interest on ₹1200 at 10% per annum for 3 years.",
+    "options": [
+      "₹360",
+      "₹460",
+      "₹310",
+      "₹1560"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "SI = (P × R × T)/100 = (1200 × 10 × 3)/100 = ₹360.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹1000 at 10% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹210",
+      "₹200",
+      "₹1210.0",
+      "₹260.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 1210.0 - 1000 = ₹210.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹2000 at 10% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹420",
+      "₹400",
+      "₹2420.0",
+      "₹470.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 2420.0 - 2000 = ₹420.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹5000 at 10% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹1050",
+      "₹1000",
+      "₹6050.0",
+      "₹1100.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 6050.0 - 5000 = ₹1050.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹10000 at 10% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹2100",
+      "₹2000",
+      "₹12100.0",
+      "₹2150.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 12100.0 - 10000 = ₹2100.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹4000 at 10% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹840",
+      "₹800",
+      "₹4840.0",
+      "₹890.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 4840.0 - 4000 = ₹840.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹8000 at 5% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹820",
+      "₹800",
+      "₹8820.0",
+      "₹870.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 8820.0 - 8000 = ₹820.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹1000 at 20% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹440",
+      "₹400",
+      "₹1440.0",
+      "₹490.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 1440.0 - 1000 = ₹440.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹2000 at 20% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹880",
+      "₹800",
+      "₹2880.0",
+      "₹930.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 2880.0 - 2000 = ₹880.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹5000 at 20% p.a. compounded annually for 2 years.",
+    "options": [
+      "₹2200",
+      "₹2000",
+      "₹7200.0",
+      "₹2250.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 7200.0 - 5000 = ₹2200.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Simple & Compound Interest",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "Find the Compound Interest on ₹1000 at 10% p.a. compounded annually for 3 years.",
+    "options": [
+      "₹331",
+      "₹300",
+      "₹1331.0",
+      "₹381.0"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "CI = P(1 + R/100)^T - P = 1331.0 - 1000 = ₹331.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 50,
+    "tags": [
+      "quant",
+      "simple_&_compound_interest"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 5 students?",
+    "options": [
+      "10",
+      "20",
+      "12",
+      "9"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(5,2) = 5! / (2! × 3!) = 10.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 6 students?",
+    "options": [
+      "15",
+      "30",
+      "17",
+      "14"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(6,2) = 6! / (2! × 4!) = 15.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 3 students be selected from a group of 6 students?",
+    "options": [
+      "20",
+      "120",
+      "23",
+      "19"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(6,3) = 6! / (3! × 3!) = 20.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 7 students?",
+    "options": [
+      "21",
+      "42",
+      "23",
+      "20"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(7,2) = 7! / (2! × 5!) = 21.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 3 students be selected from a group of 7 students?",
+    "options": [
+      "35",
+      "210",
+      "38",
+      "34"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(7,3) = 7! / (3! × 4!) = 35.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 8 students?",
+    "options": [
+      "28",
+      "56",
+      "30",
+      "27"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(8,2) = 8! / (2! × 6!) = 28.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 3 students be selected from a group of 8 students?",
+    "options": [
+      "56",
+      "336",
+      "59",
+      "55"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(8,3) = 8! / (3! × 5!) = 56.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 9 students?",
+    "options": [
+      "36",
+      "72",
+      "38",
+      "35"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(9,2) = 9! / (2! × 7!) = 36.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 2 students be selected from a group of 10 students?",
+    "options": [
+      "45",
+      "90",
+      "47",
+      "44"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(10,2) = 10! / (2! × 8!) = 45.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "In how many ways can 3 students be selected from a group of 10 students?",
+    "options": [
+      "120",
+      "720",
+      "123",
+      "119"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "C(10,3) = 10! / (3! × 7!) = 120.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 4 distinct letters?",
+    "options": [
+      "12",
+      "6",
+      "17",
+      "23"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(4,2) = 4! / 2! = 12.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 5 distinct letters?",
+    "options": [
+      "20",
+      "10",
+      "25",
+      "31"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(5,2) = 5! / 3! = 20.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 3-letter arrangements (without repetition) can be formed from 5 distinct letters?",
+    "options": [
+      "60",
+      "10",
+      "65",
+      "71"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(5,3) = 5! / 2! = 60.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 6 distinct letters?",
+    "options": [
+      "30",
+      "15",
+      "35",
+      "41"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(6,2) = 6! / 4! = 30.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 3-letter arrangements (without repetition) can be formed from 6 distinct letters?",
+    "options": [
+      "120",
+      "20",
+      "125",
+      "131"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(6,3) = 6! / 3! = 120.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 7 distinct letters?",
+    "options": [
+      "42",
+      "21",
+      "47",
+      "53"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(7,2) = 7! / 5! = 42.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 3-letter arrangements (without repetition) can be formed from 4 distinct letters?",
+    "options": [
+      "24",
+      "4",
+      "29",
+      "35"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(4,3) = 4! / 1! = 24.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 3 distinct letters?",
+    "options": [
+      "6",
+      "3",
+      "11",
+      "17"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(3,2) = 3! / 1! = 6.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 8 distinct letters?",
+    "options": [
+      "56",
+      "28",
+      "61",
+      "67"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(8,2) = 8! / 6! = 56.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Permutation & Combination",
+    "qtype": "mcq_single",
+    "difficulty": "Medium",
+    "question": "How many 2-letter arrangements (without repetition) can be formed from 9 distinct letters?",
+    "options": [
+      "72",
+      "36",
+      "77",
+      "83"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "P(9,2) = 9! / 7! = 72.",
+    "marks": 2.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 40,
+    "tags": [
+      "quant",
+      "permutation_&_combination"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 12 and 18?",
+    "options": [
+      "36",
+      "6",
+      "216",
+      "42"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(12,18) = 6, so LCM = (12×18)/6 = 36.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 24 and 36?",
+    "options": [
+      "72",
+      "12",
+      "864",
+      "84"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(24,36) = 12, so LCM = (24×36)/12 = 72.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 15 and 25?",
+    "options": [
+      "75",
+      "5",
+      "375",
+      "80"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(15,25) = 5, so LCM = (15×25)/5 = 75.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 18 and 27?",
+    "options": [
+      "54",
+      "9",
+      "486",
+      "63"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(18,27) = 9, so LCM = (18×27)/9 = 54.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 30 and 45?",
+    "options": [
+      "90",
+      "15",
+      "1350",
+      "105"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(30,45) = 15, so LCM = (30×45)/15 = 90.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 14 and 21?",
+    "options": [
+      "42",
+      "7",
+      "294",
+      "49"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(14,21) = 7, so LCM = (14×21)/7 = 42.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 16 and 24?",
+    "options": [
+      "48",
+      "8",
+      "384",
+      "56"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(16,24) = 8, so LCM = (16×24)/8 = 48.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 20 and 30?",
+    "options": [
+      "60",
+      "10",
+      "600",
+      "70"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(20,30) = 10, so LCM = (20×30)/10 = 60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 36 and 48?",
+    "options": [
+      "144",
+      "12",
+      "1728",
+      "156"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(36,48) = 12, so LCM = (36×48)/12 = 144.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Number System",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the LCM of 40 and 60?",
+    "options": [
+      "120",
+      "20",
+      "2400",
+      "140"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "HCF(40,60) = 20, so LCM = (40×60)/20 = 120.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "number_system"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 10 consecutive integers starting from 1.",
+    "options": [
+      "5.5",
+      "6.5",
+      "4.5",
+      "11"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 10)/2 = 5.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 20 consecutive integers starting from 1.",
+    "options": [
+      "10.5",
+      "11.5",
+      "9.5",
+      "21"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 20)/2 = 10.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 50 consecutive integers starting from 1.",
+    "options": [
+      "25.5",
+      "26.5",
+      "24.5",
+      "51"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 50)/2 = 25.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 100 consecutive integers starting from 1.",
+    "options": [
+      "50.5",
+      "51.5",
+      "49.5",
+      "101"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 100)/2 = 50.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 10 consecutive integers starting from 2.",
+    "options": [
+      "6.5",
+      "7.5",
+      "5.5",
+      "12"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (2 + 11)/2 = 6.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 9 consecutive integers starting from 5.",
+    "options": [
+      "9",
+      "10.0",
+      "8.0",
+      "14"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (5 + 13)/2 = 9.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 11 consecutive integers starting from 10.",
+    "options": [
+      "15",
+      "16.0",
+      "14.0",
+      "21"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (10 + 20)/2 = 15.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 15 consecutive integers starting from 1.",
+    "options": [
+      "8",
+      "9.0",
+      "7.0",
+      "16"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 15)/2 = 8.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 25 consecutive integers starting from 1.",
+    "options": [
+      "13",
+      "14.0",
+      "12.0",
+      "26"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 25)/2 = 13.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Averages",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Find the average of 40 consecutive integers starting from 1.",
+    "options": [
+      "20.5",
+      "21.5",
+      "19.5",
+      "41"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Average of consecutive integers = (First + Last)/2 = (1 + 40)/2 = 20.5.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "averages"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹100 is divided between A and B in the ratio 2:3. What is A's share?",
+    "options": [
+      "₹40",
+      "₹60",
+      "₹50",
+      "₹30"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 100 × 2/(2+3) = ₹40.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹160 is divided between A and B in the ratio 3:5. What is A's share?",
+    "options": [
+      "₹60",
+      "₹100",
+      "₹70",
+      "₹50"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 160 × 3/(3+5) = ₹60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹180 is divided between A and B in the ratio 4:5. What is A's share?",
+    "options": [
+      "₹80",
+      "₹100",
+      "₹90",
+      "₹70"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 180 × 4/(4+5) = ₹80.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹120 is divided between A and B in the ratio 1:3. What is A's share?",
+    "options": [
+      "₹30",
+      "₹90",
+      "₹40",
+      "₹20"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 120 × 1/(1+3) = ₹30.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹200 is divided between A and B in the ratio 3:7. What is A's share?",
+    "options": [
+      "₹60",
+      "₹140",
+      "₹70",
+      "₹50"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 200 × 3/(3+7) = ₹60.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹240 is divided between A and B in the ratio 5:7. What is A's share?",
+    "options": [
+      "₹100",
+      "₹140",
+      "₹110",
+      "₹90"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 240 × 5/(5+7) = ₹100.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹140 is divided between A and B in the ratio 2:5. What is A's share?",
+    "options": [
+      "₹40",
+      "₹100",
+      "₹50",
+      "₹30"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 140 × 2/(2+5) = ₹40.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹210 is divided between A and B in the ratio 3:4. What is A's share?",
+    "options": [
+      "₹90",
+      "₹120",
+      "₹100",
+      "₹80"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 210 × 3/(3+4) = ₹90.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹220 is divided between A and B in the ratio 5:6. What is A's share?",
+    "options": [
+      "₹100",
+      "₹120",
+      "₹110",
+      "₹90"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 220 × 5/(5+6) = ₹100.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Quant",
+    "topic": "Ratio & Proportion",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "₹300 is divided between A and B in the ratio 7:8. What is A's share?",
+    "options": [
+      "₹140",
+      "₹160",
+      "₹150",
+      "₹130"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "A's share = 300 × 7/(7+8) = ₹140.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 30,
+    "tags": [
+      "quant",
+      "ratio_&_proportion"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  }
+]

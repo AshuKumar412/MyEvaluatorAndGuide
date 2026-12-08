@@ -1,0 +1,132 @@
+[
+  {
+    "subject": "Interview Prep",
+    "topic": "HR Interview",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "What is the STAR method for answering behavioral interview questions?",
+    "options": [
+      "Situation, Task, Action, Result",
+      "Strategy, Target, Analysis, Review",
+      "Skill, Time, Attitude, Role",
+      "Summary, Technical, Approach, Reflection"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "STAR structures behavioral answers clearly with measurable outcomes.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "interview_prep",
+      "hr_interview"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Interview Prep",
+    "topic": "Resume & GD",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Which bullet-point format is strongest on a tech resume?",
+    "options": [
+      "Action Verb + What you built + Measurable Impact (e.g. reduced latency by 35%)",
+      "Paragraph describing college",
+      "List of hobbies first",
+      "Generic responsibilities"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Quantified impact stands out to ATS and recruiters.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "interview_prep",
+      "resume_&_gd"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Interview Prep",
+    "topic": "Company Patterns",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "TCS NQT Foundation + Advanced typically tests:",
+    "options": [
+      "Numerical, Verbal, Reasoning + Advanced Quant/Coding",
+      "Only HR questions",
+      "Only Operating Systems",
+      "Only SQL"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "TCS NQT has Foundation (Aptitude/Verbal/Reasoning) and Advanced (Quant/Reasoning + 2 Coding).",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "interview_prep",
+      "company_patterns"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Interview Prep",
+    "topic": "Company Patterns",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Amazon/Microsoft-style Online Assessments (OA) heavily emphasize:",
+    "options": [
+      "DSA (Arrays, Trees, Graphs, DP) + Edge-case handling & Time Complexity",
+      "Typing speed",
+      "HTML/CSS colors",
+      "Accounting"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Product OA rounds focus on optimal DSA solutions and edge cases.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "interview_prep",
+      "company_patterns"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  },
+  {
+    "subject": "Interview Prep",
+    "topic": "Company Patterns",
+    "qtype": "mcq_single",
+    "difficulty": "Easy",
+    "question": "Accenture & Capgemini initial rounds commonly include:",
+    "options": [
+      "Cognitive & Technical MCQs + Pseudocode/Game-based Aptitude + Coding",
+      "Only System Design",
+      "Only C++ templates",
+      "Hardware Verilog"
+    ],
+    "correct": [
+      "A"
+    ],
+    "explanation": "Service-based cognitive + pseudocode + coding pattern.",
+    "marks": 1.0,
+    "negative_marks": 0.25,
+    "est_time_sec": 60,
+    "tags": [
+      "interview_prep",
+      "company_patterns"
+    ],
+    "source": "PlacementPro Seed Bank",
+    "verified": true
+  }
+]
